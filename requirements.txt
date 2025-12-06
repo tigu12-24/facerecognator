@@ -1,0 +1,28 @@
+# Face Recognition System Dependencies
+
+# Core dependencies
+face-recognition>=1.3.0
+opencv-python>=4.5.0
+numpy>=1.19.0
+Pillow>=8.0.0
+
+# GUI (tkinter comes with Python, but pygame needed for sound)
+pygame>=2.0.0
+
+# Security
+bcrypt>=3.2.0
+cryptography>=3.4.0
+
+# Database (sqlite3 comes with Python, no need to install)
+
+# Optional: For building executable
+# pyinstaller>=4.0
+
+# Note: Some systems may require additional dependencies:
+# - dlib (required by face-recognition, may need C++ compiler on some systems)
+# - cmake (may be needed to build dlib)
+# 
+# On Windows, you may need Visual C++ Build Tools
+# On Linux: sudo apt-get install cmake build-essential
+# On macOS: brew install cmake
+
